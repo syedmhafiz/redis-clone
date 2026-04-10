@@ -1,0 +1,14 @@
+{
+  "name": "redis-clone",
+  "version": "1.0.0",
+  "description": "A simple implementation of a Redis-like in-memory data store.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["redis", "in-memory", "data store"],
+  "author": "Syed Mahmud Hafiz",
+  "license": "ISC",
+  "type": "module"
+}
